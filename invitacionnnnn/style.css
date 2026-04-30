@@ -1,0 +1,86 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("https://images.unsplash.com/photo-1506157786151-b8491531f063") no-repeat center center/cover;
+    height: 100vh;
+}
+
+/* capa oscura */
+.overlay{
+    height: 100vh;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* tarjeta */
+.card{
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.75);
+    box-shadow: 0 0 40px rgba(0,0,0,0.8);
+}
+
+/* título */
+h1{
+    font-size: 60px;
+    color: #ff2e2e;
+    animation: entrada 1s ease-out, glow 1.5s infinite alternate;
+}
+
+/* animación de entrada */
+@keyframes entrada{
+    from{
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* efecto glow */
+@keyframes glow{
+    from{
+        text-shadow: 0 0 10px #ff0000;
+    }
+    to{
+        text-shadow: 0 0 30px #ff4c4c, 0 0 50px #ff0000;
+    }
+}
+/* texto */
+.info{
+    color: white;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+/* gif */
+.gif{
+    width: 200px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* botón */
+.btn{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 15px 25px;
+    font-size: 18px;
+    color: white;
+    background-color: #25D366;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+    background-color: #1ebe5d;
+}
